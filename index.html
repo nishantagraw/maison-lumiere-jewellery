@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison Lumière | Fine Jewellery</title>
+    <meta name="description" content="Discover exquisite fine jewellery crafted with precision. Diamond rings, earrings, necklaces, bracelets and pendants from Maison Lumière.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-diamond"></div>
+            <span class="preloader-text">MAISON LUMIÈRE</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-left">
+                <button class="nav-link" data-filter="all">All</button>
+                <button class="nav-link" data-filter="rings">Rings</button>
+                <button class="nav-link" data-filter="earrings">Earrings</button>
+                <button class="nav-link" data-filter="necklaces">Necklaces</button>
+                <button class="nav-link" data-filter="bracelets">Bracelets</button>
+            </div>
+            <a href="#" class="logo">
+                <span class="logo-text">MAISON</span>
+                <span class="logo-accent">LUMIÈRE</span>
+            </a>
+            <div class="nav-right">
+                <button class="nav-icon" id="searchToggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                    </svg>
+                </button>
+                <button class="nav-icon" aria-label="Wishlist">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <button class="nav-icon" aria-label="Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <button class="mobile-link" data-filter="all">All Pieces</button>
+            <button class="mobile-link" data-filter="rings">Rings</button>
+            <button class="mobile-link" data-filter="earrings">Earrings</button>
+            <button class="mobile-link" data-filter="necklaces">Necklaces</button>
+            <button class="mobile-link" data-filter="bracelets">Bracelets</button>
+            <button class="mobile-link" data-filter="pendants">Pendants</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="images/lifestyle/necklace-lifestyle.jpg" alt="Fine Jewellery" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <span class="hero-eyebrow">The New Collection</span>
+            <h1 class="hero-title">Timeless<br><em>Elegance</em></h1>
+            <p class="hero-subtitle">Exquisite jewellery crafted with unparalleled precision and the finest diamonds</p>
+            <a href="#collection" class="hero-cta">
+                <span>Explore Collection</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M7 17l9.2-9.2M17 17V7.8H7.8"/>
+                </svg>
+            </a>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee">
+        <div class="marquee-track">
+            <span>Diamonds ✦ Elegance ✦ Craftsmanship ✦ Luxury ✦ Heritage ✦ Brilliance ✦ Diamonds ✦ Elegance ✦ Craftsmanship ✦ Luxury ✦ Heritage ✦ Brilliance ✦ Diamonds ✦ Elegance ✦ Craftsmanship ✦ Luxury ✦ Heritage ✦ Brilliance ✦</span>
+        </div>
+    </div>
+
+    <!-- Featured Categories -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Categories</span>
+                <h2 class="section-title">Shop by Category</h2>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-filter="rings">
+                    <div class="category-image-wrap">
+                        <img src="images/products/diamond-solitaire-ring.jpg" alt="Rings" loading="lazy">
+                    </div>
+                    <div class="category-info">
+                        <h3>Rings</h3>
+                        <span class="category-count">4 Pieces</span>
+                    </div>
+                </div>
+                <div class="category-card" data-filter="earrings">
+                    <div class="category-image-wrap">
+                        <img src="images/products/diamond-hoop-earrings.jpg" alt="Earrings" loading="lazy">
+                    </div>
+                    <div class="category-info">
+                        <h3>Earrings</h3>
+                        <span class="category-count">4 Pieces</span>
+                    </div>
+                </div>
+                <div class="category-card" data-filter="necklaces">
+                    <div class="category-image-wrap">
+                        <img src="images/products/diamond-tennis-necklace.jpg" alt="Necklaces" loading="lazy">
+                    </div>
+                    <div class="category-info">
+                        <h3>Necklaces</h3>
+                        <span class="category-count">4 Pieces</span>
+                    </div>
+                </div>
+                <div class="category-card" data-filter="bracelets">
+                    <div class="category-image-wrap">
+                        <img src="images/products/diamond-tennis-bracelet.jpg" alt="Bracelets" loading="lazy">
+                    </div>
+                    <div class="category-info">
+                        <h3>Bracelets</h3>
+                        <span class="category-count">3 Pieces</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lifestyle Banner -->
+    <section class="lifestyle-banner">
+        <div class="lifestyle-split">
+            <div class="lifestyle-image-side">
+                <img src="images/lifestyle/earrings-lifestyle.jpg" alt="Wearing fine diamond earrings" loading="lazy">
+            </div>
+            <div class="lifestyle-text-side">
+                <span class="section-eyebrow">Artistry & Craft</span>
+                <h2 class="lifestyle-title">Worn with<br><em>Confidence</em></h2>
+                <p class="lifestyle-desc">Each piece is meticulously crafted by master jewellers, using only the finest ethically sourced diamonds and precious metals. From selection to setting, every detail reflects our commitment to perfection.</p>
+                <div class="lifestyle-stats">
+                    <div class="stat">
+                        <span class="stat-number">D-IF</span>
+                        <span class="stat-label">Diamond Grade</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">950</span>
+                        <span class="stat-label">Platinum</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">GIA</span>
+                        <span class="stat-label">Certified</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Collection Grid -->
+    <section class="collection" id="collection">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Our Collection</span>
+                <h2 class="section-title">Signature Pieces</h2>
+                <p class="section-desc">Discover our curated selection of fine jewellery, each piece a testament to exceptional craftsmanship</p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="filter-tabs" id="filterTabs">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="rings">Rings</button>
+                <button class="filter-tab" data-filter="earrings">Earrings</button>
+                <button class="filter-tab" data-filter="necklaces">Necklaces</button>
+                <button class="filter-tab" data-filter="bracelets">Bracelets</button>
+                <button class="filter-tab" data-filter="pendants">Pendants</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+
+                <!-- Product 1 -->
+                <div class="product-card" data-category="earrings">
+                    <div class="product-image-wrap">
+                        <img src="images/products/diamond-hoop-earrings.jpg" alt="Diamond Hoop Earrings" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                        <span class="product-badge">Bestseller</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Earrings</span>
+                        <h3 class="product-name">Diamond Hoop Earrings</h3>
+                        <p class="product-detail">18k White Gold · 1.20ct Total</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$4,850</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="rings">
+                    <div class="product-image-wrap">
+                        <img src="images/products/diamond-solitaire-ring.jpg" alt="Diamond Solitaire Ring" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                        <span class="product-badge new">New</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Rings</span>
+                        <h3 class="product-name">Diamond Solitaire Ring</h3>
+                        <p class="product-detail">Platinum · 2.01ct Round Brilliant</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$18,500</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="necklaces">
+                    <div class="product-image-wrap">
+                        <img src="images/products/diamond-tennis-necklace.jpg" alt="Diamond Tennis Necklace" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Necklaces</span>
+                        <h3 class="product-name">Diamond Tennis Necklace</h3>
+                        <p class="product-detail">18k White Gold · 8.50ct Total</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$24,900</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="bracelets">
+                    <div class="product-image-wrap">
+                        <img src="images/products/diamond-tennis-bracelet.jpg" alt="Diamond Tennis Bracelet" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                        <span class="product-badge">Bestseller</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bracelets</span>
+                        <h3 class="product-name">Diamond Tennis Bracelet</h3>
+                        <p class="product-detail">Platinum · 5.00ct Total</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$12,750</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="earrings">
+                    <div class="product-image-wrap">
+                        <img src="images/products/diamond-stud-earrings.jpg" alt="Diamond Stud Earrings" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Earrings</span>
+                        <h3 class="product-name">Diamond Stud Earrings</h3>
+                        <p class="product-detail">Platinum · 1.50ct Total</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$6,200</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="necklaces">
+                    <div class="product-image-wrap">
+                        <img src="images/products/gold-pendant-necklace.jpg" alt="Gold Pendant Necklace" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                        <span class="product-badge new">New</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Necklaces</span>
+                        <h3 class="product-name">Gold Diamond Pendant</h3>
+                        <p class="product-detail">18k Gold · 0.85ct Pear Diamond</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$3,950</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" data-category="rings">
+                    <div class="product-image-wrap">
+                        <img src="images/products/diamond-eternity-ring.jpg" alt="Diamond Eternity Ring" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Rings</span>
+                        <h3 class="product-name">Diamond Eternity Band</h3>
+                        <p class="product-detail">Platinum · 2.00ct Channel Set</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$7,800</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card" data-category="bracelets">
+                    <div class="product-image-wrap">
+                        <img src="images/products/gold-bangle-bracelet.jpg" alt="Gold Bangle Bracelet" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bracelets</span>
+                        <h3 class="product-name">Gold Diamond Bangle</h3>
+                        <p class="product-detail">18k Yellow Gold · Diamond Accents</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$5,400</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card" data-category="rings">
+                    <div class="product-image-wrap">
+                        <img src="images/products/emerald-cocktail-ring.jpg" alt="Emerald Cocktail Ring" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                        <span class="product-badge exclusive">Exclusive</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Rings</span>
+                        <h3 class="product-name">Emerald Cocktail Ring</h3>
+                        <p class="product-detail">18k White Gold · 3.20ct Emerald</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$15,200</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="product-card" data-category="earrings">
+                    <div class="product-image-wrap">
+                        <img src="images/products/pearl-drop-earrings.jpg" alt="Pearl Drop Earrings" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Earrings</span>
+                        <h3 class="product-name">South Sea Pearl Drops</h3>
+                        <p class="product-detail">18k White Gold · Diamond Accent</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$3,200</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 11 -->
+                <div class="product-card" data-category="pendants">
+                    <div class="product-image-wrap">
+                        <img src="images/products/sapphire-pendant.jpg" alt="Sapphire Pendant" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                        <span class="product-badge exclusive">Exclusive</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Pendants</span>
+                        <h3 class="product-name">Sapphire Halo Pendant</h3>
+                        <p class="product-detail">18k White Gold · 2.50ct Sapphire</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$8,900</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Products 12-22: Reusing images with different product names to show full range -->
+
+                <!-- Product 12 -->
+                <div class="product-card" data-category="rings">
+                    <div class="product-image-wrap">
+                        <img src="images/products/diamond-solitaire-ring.jpg" alt="Princess Cut Diamond Ring" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Rings</span>
+                        <h3 class="product-name">Three Stone Diamond Ring</h3>
+                        <p class="product-detail">Platinum · 2.80ct Total</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$22,400</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 13 -->
+                <div class="product-card" data-category="earrings">
+                    <div class="product-image-wrap">
+                        <img src="images/products/diamond-hoop-earrings.jpg" alt="Petite Diamond Hoops" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Earrings</span>
+                        <h3 class="product-name">Petite Diamond Huggie Hoops</h3>
+                        <p class="product-detail">18k Rose Gold · 0.60ct Total</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$2,450</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 14 -->
+                <div class="product-card" data-category="necklaces">
+                    <div class="product-image-wrap">
+                        <img src="images/products/diamond-tennis-necklace.jpg" alt="Rivière Necklace" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Necklaces</span>
+                        <h3 class="product-name">Rivière Diamond Necklace</h3>
+                        <p class="product-detail">Platinum · 12.00ct Graduated</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$42,500</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 15 -->
+                <div class="product-card" data-category="bracelets">
+                    <div class="product-image-wrap">
+                        <img src="images/products/diamond-tennis-bracelet.jpg" alt="Classic Chain Bracelet" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                        <span class="product-badge new">New</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bracelets</span>
+                        <h3 class="product-name">Diamond Station Bracelet</h3>
+                        <p class="product-detail">18k White Gold · 1.50ct Total</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$4,200</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 16 -->
+                <div class="product-card" data-category="pendants">
+                    <div class="product-image-wrap">
+                        <img src="images/products/gold-pendant-necklace.jpg" alt="Diamond Heart Pendant" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Pendants</span>
+                        <h3 class="product-name">Diamond Heart Pendant</h3>
+                        <p class="product-detail">18k Gold · 0.75ct Diamond</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$2,800</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 17 -->
+                <div class="product-card" data-category="necklaces">
+                    <div class="product-image-wrap">
+                        <img src="images/products/gold-pendant-necklace.jpg" alt="Layered Chain Necklace" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Necklaces</span>
+                        <h3 class="product-name">Layered Gold Chain</h3>
+                        <p class="product-detail">18k Yellow Gold · Triple Layer</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$2,150</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 18 -->
+                <div class="product-card" data-category="pendants">
+                    <div class="product-image-wrap">
+                        <img src="images/products/sapphire-pendant.jpg" alt="Ruby Pendant" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Pendants</span>
+                        <h3 class="product-name">Emerald Drop Pendant</h3>
+                        <p class="product-detail">Platinum · 1.80ct Emerald</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$6,500</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 19 -->
+                <div class="product-card" data-category="earrings">
+                    <div class="product-image-wrap">
+                        <img src="images/products/diamond-stud-earrings.jpg" alt="Bezel Set Studs" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Earrings</span>
+                        <h3 class="product-name">Bezel Set Diamond Studs</h3>
+                        <p class="product-detail">18k Yellow Gold · 1.00ct Total</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$4,100</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 20 -->
+                <div class="product-card" data-category="pendants">
+                    <div class="product-image-wrap">
+                        <img src="images/products/sapphire-pendant.jpg" alt="Diamond Solitaire Pendant" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                        <span class="product-badge new">New</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Pendants</span>
+                        <h3 class="product-name">Diamond Solitaire Pendant</h3>
+                        <p class="product-detail">Platinum · 1.00ct Round Brilliant</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$5,600</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 21 -->
+                <div class="product-card" data-category="rings">
+                    <div class="product-image-wrap">
+                        <img src="images/products/diamond-eternity-ring.jpg" alt="Wedding Band Set" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Rings</span>
+                        <h3 class="product-name">Pavé Wedding Band</h3>
+                        <p class="product-detail">Platinum · 0.50ct Micro Pavé</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$3,200</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 22 -->
+                <div class="product-card" data-category="bracelets">
+                    <div class="product-image-wrap">
+                        <img src="images/products/gold-bangle-bracelet.jpg" alt="Rose Gold Bangle" loading="lazy">
+                        <div class="product-actions">
+                            <button class="product-action" aria-label="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="product-action" aria-label="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bracelets</span>
+                        <h3 class="product-name">Rose Gold Stackable Bangle</h3>
+                        <p class="product-detail">18k Rose Gold · Diamond Trim</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$3,650</span>
+                            <button class="add-to-cart-btn" aria-label="Add to Cart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Promise Banner -->
+    <section class="promise">
+        <div class="container">
+            <div class="promise-grid">
+                <div class="promise-item">
+                    <div class="promise-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h4>Lifetime Warranty</h4>
+                    <p>Every piece is backed by our comprehensive lifetime warranty</p>
+                </div>
+                <div class="promise-item">
+                    <div class="promise-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                            <rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+                        </svg>
+                    </div>
+                    <h4>Free Shipping</h4>
+                    <p>Complimentary insured shipping on all orders worldwide</p>
+                </div>
+                <div class="promise-item">
+                    <div class="promise-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h4>Luxury Packaging</h4>
+                    <p>Presented in our signature gift box with certificate of authenticity</p>
+                </div>
+                <div class="promise-item">
+                    <div class="promise-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>
+                        </svg>
+                    </div>
+                    <h4>GIA Certified</h4>
+                    <p>All diamonds are independently graded and certified by GIA</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-inner">
+                <span class="section-eyebrow">Stay Updated</span>
+                <h2 class="newsletter-title">Join Our World</h2>
+                <p class="newsletter-desc">Be the first to discover new collections, exclusive offers and invitations to private events</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Your email address" required id="emailInput">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-text">MAISON</span>
+                        <span class="logo-accent">LUMIÈRE</span>
+                    </a>
+                    <p class="footer-tagline">Exquisite fine jewellery crafted with timeless elegance and unparalleled precision.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="Pinterest">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Collections</h4>
+                    <a href="#">Rings</a>
+                    <a href="#">Earrings</a>
+                    <a href="#">Necklaces</a>
+                    <a href="#">Bracelets</a>
+                    <a href="#">Pendants</a>
+                </div>
+                <div class="footer-col">
+                    <h4>About</h4>
+                    <a href="#">Our Story</a>
+                    <a href="#">Craftsmanship</a>
+                    <a href="#">Sustainability</a>
+                    <a href="#">Careers</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <a href="#">Contact Us</a>
+                    <a href="#">Size Guide</a>
+                    <a href="#">Shipping</a>
+                    <a href="#">Returns</a>
+                    <a href="#">FAQs</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Maison Lumière. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="modal" id="quickViewModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="" alt="" id="modalImage">
+                </div>
+                <div class="modal-info">
+                    <span class="product-category" id="modalCategory"></span>
+                    <h2 id="modalName"></h2>
+                    <p id="modalDetail"></p>
+                    <span class="product-price" id="modalPrice"></span>
+                    <button class="modal-add-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
